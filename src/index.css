@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-med-dark: #0f4c75;
+  --color-med-blue: #3282b8;
+  --color-med-teal: #0d9488;
+}
+
+.medical-gradient {
+  background: linear-gradient(135deg, #0f4c75 0%, #3282b8 100%);
+}
+
+.service-card {
+  transition: all 0.2s ease;
+  border: 1px solid #e2e8f0;
+}
+
+.service-card:hover {
+  border-color: #3282b8;
+  transform: translateY(-2px);
+}
+
+.btn-teal {
+  background-color: #0d9488;
+  color: white;
+}
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

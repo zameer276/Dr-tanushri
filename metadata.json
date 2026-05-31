@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Tanushri Talekar Physiotherapy Clinic",
+  "description": "Professional, premium physiotherapy services in Mumbai by Dr. Tanushri Talekar (डॉ. तनुश्री तालेकर). Book specialized treatment for pain management, rehabilitation, and sports injuries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
